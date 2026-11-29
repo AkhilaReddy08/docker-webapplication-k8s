@@ -1,1 +1,0 @@
-# docker-webapplication-k8s
